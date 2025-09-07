@@ -10,19 +10,19 @@ const teamMembers = [
   {
     name: "Alexandre Dupont",
     role: "Founder & Head Coach",
-    avatar: "https://picsum.photos/100/100?random=1",
+    avatar: "/PROHE1.jpeg",
     aiHint: "man face",
   },
   {
     name: "Marie Dubois",
     role: "Art Director",
-    avatar: "https://picsum.photos/100/100?random=2",
+    avatar: "/PROHE2.jpeg",
     aiHint: "woman face",
   },
   {
     name: "Julien Girard",
     role: "Sports Coordinator",
-    avatar: "https://picsum.photos/100/100?random=3",
+    avatar: "/PROHE3.jpeg",
     aiHint: "man face",
   },
 ];
