@@ -8,8 +8,8 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 const teamMembers = [
   {
-    name: "Alexandre Dupont",
-    role: "Founder & Head Coach",
+    name: "Kheroufi Lotfi",
+    role: "Dirigeant",
     avatar: "/PROHE1.jpeg",
     aiHint: "man face",
   },
