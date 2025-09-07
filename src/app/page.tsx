@@ -3,7 +3,6 @@ import Footer from '@/components/layout/footer';
 import Hero from '@/components/sections/hero';
 import Activities from '@/components/sections/activities';
 import Events from '@/components/sections/events';
-import AiSuggestions from '@/components/sections/ai-suggestions';
 import Contact from '@/components/sections/contact';
 
 export default function Home() {
@@ -14,7 +13,6 @@ export default function Home() {
         <Hero />
         <Activities />
         <Events />
-        <AiSuggestions />
         <Contact />
       </main>
       <Footer />
