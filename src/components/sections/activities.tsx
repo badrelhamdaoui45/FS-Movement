@@ -7,28 +7,28 @@ const activities = [
     title: "Urban Dance",
     description: "Express yourself through hip-hop, breakdance, and contemporary styles.",
     icon: <Music className="h-8 w-8 text-primary" />,
-    image: "https://picsum.photos/600/400?random=1",
+    image: "/IMA9.jpeg",
     aiHint: "dance urban"
   },
   {
     title: "Street Sports",
     description: "Master skills in skateboarding, BMX, and parkour in a safe environment.",
     icon: <Bike className="h-8 w-8 text-primary" />,
-    image: "https://picsum.photos/600/400?random=2",
+    image: "/IMA8.jpeg",
     aiHint: "skateboarding parkour"
   },
   {
     title: "Graffiti & Street Art",
     description: "Unleash your creativity on canvases and walls with spray paint and markers.",
     icon: <Paintbrush className="h-8 w-8 text-primary" />,
-    image: "https://picsum.photos/600/400?random=3",
+    image: "/IMA7.jpeg",
     aiHint: "graffiti street art"
   },
   {
     title: "Fighting Spirit Kids",
     description: "Strength, discipline, and respect through martial arts and fitness training.",
     icon: <Dumbbell className="h-8 w-8 text-primary" />,
-    image: "https://picsum.photos/600/400?random=4",
+    image: "/IMA6.jpeg",
     aiHint: "kids training"
   },
 ];
