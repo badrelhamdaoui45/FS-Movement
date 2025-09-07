@@ -2,12 +2,14 @@ import { Logo } from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
+import Link from "next/link";
 
 const navLinks = [
   { href: "/#activities", label: "Activities" },
   { href: "/#events", label: "Events" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/about", label: "About Us" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -17,14 +19,14 @@ export default function Header() {
         <Logo />
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           {navLinks.map((link) => (
-            <a key={link.href} href={link.href} className="transition-colors hover:text-primary">
+            <Link key={link.label} href={link.href} className="transition-colors hover:text-primary">
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
         <div className="flex items-center gap-4">
           <Button asChild className="hidden sm:inline-flex">
-            <a href="#contact">Get in Touch</a>
+            <a href="/#contact">Get in Touch</a>
           </Button>
           <Sheet>
             <SheetTrigger asChild>
@@ -38,13 +40,13 @@ export default function Header() {
                 <Logo />
                 <nav className="flex flex-col gap-4 text-lg font-medium">
                   {navLinks.map((link) => (
-                    <a key={link.href} href={link.href} className="transition-colors hover:text-primary">
+                    <Link key={link.label} href={link.href} className="transition-colors hover:text-primary">
                       {link.label}
-                    </a>
+                    </Link>
                   ))}
                 </nav>
                  <Button asChild>
-                    <a href="#contact">Get in Touch</a>
+                    <a href="/#contact">Get in Touch</a>
                   </Button>
               </div>
             </SheetContent>
