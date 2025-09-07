@@ -20,8 +20,8 @@ const teamMembers = [
     aiHint: "woman face",
   },
   {
-    name: "Julien Girard",
-    role: "Sports Coordinator",
+    name: "Brie Paulet",
+    role: "bénévolat",
     avatar: "/PROHE3.jpeg",
     aiHint: "man face",
   },
