@@ -6,11 +6,11 @@ export default function Hero() {
     <section className="relative h-[60vh] min-h-[400px] w-full flex items-center justify-center text-center text-white">
       <div className="absolute inset-0 -z-10">
         <Image
-          src="https://picsum.photos/1920/1080?random=0"
+          src="/IMA10.jpeg"
           alt="Urban sports and arts"
           fill
           priority
-          data-ai-hint="action sport"
+          data-ai-hint="group activity"
           className="object-cover brightness-50"
         />
       </div>
