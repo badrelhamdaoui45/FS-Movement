@@ -21,7 +21,7 @@ const teamMembers = [
   },
   {
     name: "Brie Paulet",
-    role: "bénévolat",
+    role: "secrétaire",
     avatar: "/PROHE3.jpeg",
     aiHint: "man face",
   },
