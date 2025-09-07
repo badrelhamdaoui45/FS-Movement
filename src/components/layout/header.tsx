@@ -4,9 +4,10 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
 
 const navLinks = [
-  { href: "#activities", label: "Activities" },
-  { href: "#events", label: "Events" },
-  { href: "#ai-suggestions", label: "Content Ideas" },
+  { href: "/#activities", label: "Activities" },
+  { href: "/#events", label: "Events" },
+  { href: "/#ai-suggestions", label: "Content Ideas" },
+  { href: "/about", label: "About Us" },
   { href: "#contact", label: "Contact" },
 ];
 
